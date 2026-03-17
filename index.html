@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>Alarm Clock</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head> 
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Alarm Clock</h1>
+
+<div id="clock">00:00:00</div>
+
+<label>Date</label>
+<input type="date" id="alarmDate">
+
+<label>Time</label>
+<input type="time" id="alarmTime">
+
+<button id="addAlarm">Add Alarm</button>
+
+<h3>Active Alarms</h3>
+
+<ul id="alarmList"></ul>
+
+</div>
+
+</div>
+
+<audio id="alarmSound" src="{{ url_for('static', filename='alarm.mp3') }}"></audio>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
